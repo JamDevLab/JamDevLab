@@ -24,6 +24,7 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 
 #### 🖥️ Desktop
 
+- **[hacd](https://github.com/JamDevLab/hacd)** (HA Companion Desktop): your Windows or Linux PC as a device in Home Assistant, from the tray. Sensors, notifications, PC commands and your dashboard in a tray popup. Uses the official Mobile App integration, written in Rust.
 - **[ntfy-desktop-native](https://github.com/JamDevLab/ntfy-desktop-native)**: native ntfy notifications for Windows and Linux, written in Rust.
 
 #### 📐 Education
