@@ -1,6 +1,6 @@
 ### Moin 👋
 
-I build small, privacy-friendly tools for self-hosting, the homelab and everyday life. No cloud, no trackers, open source (AGPL-3.0).
+I build small, privacy-friendly tools for self-hosting, the homelab and everyday life. No cloud, no trackers, open source.
 
 *Ich baue kleine, datenschutzfreundliche Tools für Self-Hosting, das Homelab und den Alltag. Ohne Cloud, ohne Tracker, Open Source.*
 
@@ -26,6 +26,7 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 
 - **[hacd](https://github.com/JamDevLab/hacd)** (HA Companion Desktop): your Windows or Linux PC as a device in Home Assistant, from the tray. Sensors, notifications, PC commands and your dashboard in a tray popup. Uses the official Mobile App integration, written in Rust.
 - **[ntfy-desktop-native](https://github.com/JamDevLab/ntfy-desktop-native)**: native ntfy notifications for Windows and Linux, written in Rust.
+- **[tacita](https://github.com/JamDevLab/tacita)**: system-wide microphone mute for Windows from the tray. One hotkey, push to talk, and it shows the state the device really reports. C# / .NET 8.
 
 #### 📐 Education
 
