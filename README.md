@@ -7,6 +7,7 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 #### 🏠 Self-hosted & homelab
 
 - **[GutKeeper](https://github.com/JamDevLab/GutKeeper)**: self-hosted bowel diary (PWA + Android app) with the Bristol stool scale, statistics and PDF reports for your doctor. Offline-first, optional end-to-end encryption.
+- **[ListHaven](https://github.com/JamDevLab/ListHaven)**: todo and shopping lists that work offline and sync through your own server (PWA + Android app). Shared lists, boards, reminders and CalDAV.
 - **[jellyfin-livestream-proxy](https://github.com/JamDevLab/jellyfin-livestream-proxy)**: Twitch channels as Live TV in Jellyfin (M3U tuner and XMLTV guide via streamlink).
 - **[pushscan2folder](https://github.com/JamDevLab/pushscan2folder)**: scan from the Canon PIXMA panel straight into a folder or paperless-ngx (Docker, multi-page PDF, web UI).
 - **[ha-tenda-ch7](https://github.com/JamDevLab/ha-tenda-ch7)**: local Home Assistant integration for Tenda CH7 cameras, no cloud.
