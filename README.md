@@ -10,6 +10,8 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 - **[jellyfin-livestream-proxy](https://github.com/JamDevLab/jellyfin-livestream-proxy)**: Twitch channels as Live TV in Jellyfin (M3U tuner and XMLTV guide via streamlink).
 - **[pushscan2folder](https://github.com/JamDevLab/pushscan2folder)**: scan from the Canon PIXMA panel straight into a folder or paperless-ngx (Docker, multi-page PDF, web UI).
 - **[ha-tenda-ch7](https://github.com/JamDevLab/ha-tenda-ch7)**: local Home Assistant integration for Tenda CH7 cameras, no cloud.
+- **[govee-lan-ble](https://github.com/JamDevLab/govee-lan-ble)**: local control for Govee LED strips, tested with the H6159. Home Assistant integration (LAN API with Bluetooth LE fallback) and ESPHome component.
+- **[beatsaver-playlist-proxy](https://github.com/JamDevLab/beatsaver-playlist-proxy)**: lets Beat Saber sync BeatSaver playlists that need a login, such as your bookmarks (Docker).
 
 #### 🧩 Browser extensions (Chrome & Firefox)
 
@@ -19,6 +21,8 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 
 #### 📱 Android & Wear OS
 
+- **[sensorium](https://github.com/JamDevLab/sensorium)**: 68 offline tools that use the sensors, camera, microphone and NFC of your phone, from level and compass to text scanner and calculators. No internet permission.
+- **[noduslux](https://github.com/JamDevLab/noduslux)**: network diagnostics with LAN scan, Wi-Fi analyzer, Bluetooth LE scanner, DNS and port checks. An optional ESP32 module adds Wi-Fi functions a phone cannot do.
 - **[bonanox](https://github.com/JamDevLab/bonanox)**: sleep timer that fades out and pauses your media and turns the screen off. No internet permission.
 - **[ghost8](https://github.com/JamDevLab/ghost8)**: seven-segment LCD watch face for Wear OS.
 
