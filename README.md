@@ -25,6 +25,7 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 
 - **[sensorium](https://github.com/JamDevLab/sensorium)**: 68 offline tools that use the sensors, camera, microphone and NFC of your phone, from level and compass to text scanner and calculators. No internet permission.
 - **[noduslux](https://github.com/JamDevLab/noduslux)**: network diagnostics with LAN scan, Wi-Fi analyzer, Bluetooth LE scanner, DNS and port checks. An optional ESP32 module adds Wi-Fi functions a phone cannot do.
+- **[ProMemoria](https://github.com/JamDevLab/promemoria)**: reminders for tasks and medication that ring like an alarm clock. The lock screen does not show what is due unless you allow it. No account, no internet permission.
 - **[bonanox](https://github.com/JamDevLab/bonanox)**: sleep timer that fades out and pauses your media and turns the screen off. No internet permission.
 - **[ghost8](https://github.com/JamDevLab/ghost8)**: seven-segment LCD watch face for Wear OS.
 
