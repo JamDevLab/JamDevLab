@@ -1,8 +1,8 @@
 ### Moin 👋
 
-I build small, privacy-friendly tools for self-hosting, the homelab and everyday life. No cloud, no trackers, open source.
+I build privacy-friendly apps and tools for your phone, your PC and your homelab. No trackers, open source.
 
-*Ich baue kleine, datenschutzfreundliche Tools für Self-Hosting, das Homelab und den Alltag. Ohne Cloud, ohne Tracker, Open Source.*
+*Ich baue datenschutzfreundliche Apps und Tools für Handy, PC und Homelab. Ohne Tracker, Open Source.*
 
 #### 🏠 Self-hosted & homelab
 
