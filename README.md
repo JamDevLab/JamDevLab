@@ -15,11 +15,11 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 - **[govee-lan-ble](https://github.com/JamDevLab/govee-lan-ble)**: local control for Govee LED strips, tested with the H6159. Home Assistant integration (LAN API with Bluetooth LE fallback) and ESPHome component.
 - **[beatsaver-playlist-proxy](https://github.com/JamDevLab/beatsaver-playlist-proxy)**: lets Beat Saber sync BeatSaver playlists that need a login, such as your bookmarks (Docker).
 
-#### 🧩 Browser extensions (Chrome & Firefox)
+#### 🖥️ Desktop
 
-- **[navidrome-checker](https://github.com/JamDevLab/navidrome-checker)**: shows whether the song playing on Spotify, YouTube Music and others is already in your Navidrome library.
-- **[mealie-recipe-importer](https://github.com/JamDevLab/mealie-recipe-importer)**: imports the recipe from the open web page into your Mealie server.
-- **[mealie-bulk-editor](https://github.com/JamDevLab/mealie-bulk-editor)**: bulk-edit Mealie recipes (tags, categories, delete).
+- **[hacd](https://github.com/JamDevLab/hacd)** (HA Companion Desktop): your Windows or Linux PC as a device in Home Assistant, from the tray. Sensors, notifications, PC commands, Assist and a quick panel with your entities at the tray icon. Uses the official Mobile App integration, written in Rust.
+- **[ntfy-desktop-native](https://github.com/JamDevLab/ntfy-desktop-native)**: native ntfy notifications for Windows and Linux, written in Rust.
+- **[tacita](https://github.com/JamDevLab/tacita)**: system-wide microphone mute for Windows from the tray. Global hotkeys, push to talk, and it shows the state the device really reports. C# / .NET 8.
 
 #### 📱 Android & Wear OS
 
@@ -28,11 +28,11 @@ I build small, privacy-friendly tools for self-hosting, the homelab and everyday
 - **[bonanox](https://github.com/JamDevLab/bonanox)**: sleep timer that fades out and pauses your media and turns the screen off. No internet permission.
 - **[ghost8](https://github.com/JamDevLab/ghost8)**: seven-segment LCD watch face for Wear OS.
 
-#### 🖥️ Desktop
+#### 🧩 Browser extensions (Chrome & Firefox)
 
-- **[hacd](https://github.com/JamDevLab/hacd)** (HA Companion Desktop): your Windows or Linux PC as a device in Home Assistant, from the tray. Sensors, notifications, PC commands, Assist and a quick panel with your entities at the tray icon. Uses the official Mobile App integration, written in Rust.
-- **[ntfy-desktop-native](https://github.com/JamDevLab/ntfy-desktop-native)**: native ntfy notifications for Windows and Linux, written in Rust.
-- **[tacita](https://github.com/JamDevLab/tacita)**: system-wide microphone mute for Windows from the tray. Global hotkeys, push to talk, and it shows the state the device really reports. C# / .NET 8.
+- **[navidrome-checker](https://github.com/JamDevLab/navidrome-checker)**: shows whether the song playing on Spotify, YouTube Music and others is already in your Navidrome library.
+- **[mealie-recipe-importer](https://github.com/JamDevLab/mealie-recipe-importer)**: imports the recipe from the open web page into your Mealie server.
+- **[mealie-bulk-editor](https://github.com/JamDevLab/mealie-bulk-editor)**: bulk-edit Mealie recipes (tags, categories, delete).
 
 #### 🎮 Game mods
 
